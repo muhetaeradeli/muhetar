@@ -1,10 +1,31 @@
 {
- "updated": "2026-11-29T19:18:47.877274+00:00",
+ "updated": "2026-11-30T01:46:49.835882+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
  },
  "items": [
+  {
+   "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uaU13YmNEbDlPYmY0bGtLZjNfRDZhcU51R25zTDlOM2NrS0NfM19RbUhMZWlWMTF3b2xwdFNYSVZHMzNzVVlJUWY1d0hNZw?oc=5",
+   "source": "AIBase",
+   "tier": "未核实",
+   "date": "2026-11-30T01:12:00+00:00"
+  },
+  {
+   "title": "《GTA 6》暂无PC版，《荒野大镖客2》Steam同时在线人数破10.5万创新高",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zaTN2TENuWGwxNGxKbHZzOHEwUDM2cWFaUC03UVlnSmlsRE9JV2VqREZGTG94M210STRNVFgzaGsxbnMxS0FlTQ?oc=5",
+   "source": "凤凰网",
+   "tier": "未核实",
+   "date": "2026-11-29T23:33:33+00:00"
+  },
+  {
+   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelRITnRFQjFnQW1RTmZIUldMMEFHNk10WnpUVFFRNXBIbE95OENvZ0pZRVZwdGVITl9DbElKZjlsT0NWWUVpcTF0T2pvWkNremJpSFEtS2wwbC1YZkVWVnRCcTFDZjkxTksyUEY5Z2xReWFaQURDNWNoRWRvRlVXOWFjWEpqY0hXWWwzbnhTcXBnYzczc21yU2N5V0dpc2VjaFhMN1dpNWtveEdDNlgyM3J1SkJmSUpiaG5zUGtlczdNd3o1UUJ4MjUzem1RQl9wV0tN?oc=5",
+   "source": "PC Gamer",
+   "tier": "媒体",
+   "date": "2026-11-29T19:46:57+00:00"
+  },
   {
    "title": "GTA 6 PC Release Date And GTA 6 Online: What We Know So Far",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdTdFekVuX1VqTGx5UDU1ZnEtVzBNMjlNcDZKWEcyUllWeTFaN2JTQkRYZmNETUQ5SmdjU1N6cXl5amtBdlRqNWZVZlRremJVdHRIa29KZ05sNURieFplZUMtYzV6SHVJVFF0eU40Mk82T2htUVREU1pfVG15WF9XWVNWblQxdHNJ?oc=5",
@@ -249,6 +270,13 @@
    "source": "驱动之家",
    "tier": "媒体",
    "date": "2026-11-26T08:27:00+00:00"
+  },
+  {
+   "title": "《GTA6》锁30帧别怪R星！PC 版需要什么配置？",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82NHRsSkQ1QUd1RWxYblVoS3J5a0xwZ0Vudkk0ODdwWUVYN0hFWTlpMk1jZHlIbk1xMzFoa3V3ZHYzd25ybldacXdUYmNzWC11cHRyenZ3?oc=5",
+   "source": "3DM",
+   "tier": "未核实",
+   "date": "2026-11-26T05:39:00+00:00"
   },
   {
    "title": "The state of GTA 6 on PC: Everything you need to know",
@@ -646,6 +674,13 @@
    "title": "《GTA6》无PC版！PC Gamer整理11月游戏日历",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VXpHZlphUUdMMkxYOVQ4MFZWTjNQZTZFT0x4MUI2XzV1Zi1CbXdBTm54SGZaSFZNZFI4NlFjaU9iMUFuLVpaeVkwNnpvOVRldHZOc2FB?oc=5",
    "source": "news.qq.com",
+   "tier": "未核实",
+   "date": "2026-11-07T08:00:00+00:00"
+  },
+  {
+   "title": "An Update On A Possible ‘GTA 6’ PC Release Date Plans, Due To AI",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUm44VXNFak5YN3lKX3ExajVEQmM1SzFwb1JtWC1UOGRXLXZJZmFBWGo3UEw3N19QX1FVaE1BQ2VIZno3SVdCVkFXMWFISjRlRG1PLUJ2ZUpiNmZNS3BYTzNsVEcweWVDanlqbVRqSEF1UVM2Si1hYUFCVWx3c0VOazBiRll5UEprX29zWGhDRlhyTDIyT1dobi01cTdXUk5Mc2h3NnlXTEtvWHVtLVBoLTJB?oc=5",
+   "source": "Forbes",
    "tier": "未核实",
    "date": "2026-11-07T08:00:00+00:00"
   },
