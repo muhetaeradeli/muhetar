@@ -1,7 +1,7 @@
 #!/bin/bash
 # The film under your own music: MUSIC=my-music/background.mp3 tools/finish_music.sh
 # With a narration track (out/voice.wav from node song.js, built from my-voice/ by tools/build_voice.py) the voice is
-# mixed in at 95 % beside the music at 5 % (BED=-20.5 for 60/40); without one (VOICE=0) the film has music only.
+# mixed in at 90 % beside the music at 10 % (BED=-20.5 for 60/40); without one (VOICE=0) the film has music only.
 # The music is levelled to −20.5 LUFS — the 40 % bed beside a narrator at about −17 LUFS — trimmed or padded to the
 # film and faded at the end. Writes out/final/<N>-1080p.mp4: 1920×1080, two-pass ≈ 4.4 Mbit/s (≈ 350 MB, small
 # enough for messengers). The picture is rendered at RES (default 1440) and scaled down, which keeps it sharper.
@@ -11,8 +11,8 @@ RES=${RES:-1440}; MUSIC=${MUSIC:-my-music/background.mp3}
 N=${NAME:-Шексіздік-пен-мәңгілік}; O=out/final; mkdir -p $O
 D=$(node -e "console.log(require('./score.js').DURATION)")
 VOICE=${VOICE:-1}
-# music level (voice ≈ −20 LUFS): −45.5 LUFS = 5 % music beside 95 % voice; −29 ≈ 20 %; −20.5 ≈ 40 %
-BED=${BED:--45.5}
+# music level (voice ≈ −20 LUFS): −39 LUFS = 10 % music beside 90 % voice; −45.5 ≈ 5 %; −29 ≈ 20 %; −20.5 ≈ 40 %
+BED=${BED:--39}
 ffmpeg -v error -y -i "$MUSIC" -af "loudnorm=I=$BED:TP=-2:LRA=11:linear=true,apad,atrim=0:$D,afade=t=in:d=0.4,afade=t=out:st=$((D - 4)):d=4" -ar 48000 -ac 2 -c:a pcm_s16le out/user-bed.wav
 if [ "$RES" = "1080" ]; then SRC=out/video.mp4; else SRC=out/video-${RES}p.mp4; fi
 k=$(echo "$RES / 1080" | bc -l); px() { printf '%.0f' "$(echo "$1 * $k" | bc -l)"; }
