@@ -8,11 +8,11 @@
   "url": "https://www.flickr.com/photos/37583176@N00/8239495472"
  },
  {
-  "name": "a_ast2",
-  "title": "IMG_9102 Astana",
+  "name": "a_ast6",
+  "title": "IMG_9165 Astana",
   "author": "Ninara",
   "license": "CC BY 2.0",
-  "url": "https://www.flickr.com/photos/37583176@N00/7569549872"
+  "url": "https://www.flickr.com/photos/37583176@N00/7572669138"
  },
  {
   "name": "a_ast5",
