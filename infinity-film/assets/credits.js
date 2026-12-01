@@ -874,5 +874,278 @@
   "author": "likeablerodent",
   "license": "CC BY-SA 2.0",
   "url": "https://commons.wikimedia.org/wiki/File:Kazakhstan_in_autumn_(9720298344).jpg"
+ },
+ {
+  "name": "a_ast3",
+  "title": "IMG_9254 Astana",
+  "author": "Ninara",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/37583176@N00/8238416007"
+ },
+ {
+  "name": "undp_salt",
+  "title": "Sandy steppe with salt lake",
+  "author": "UNDP in Europe and Central Asia",
+  "license": "CC BY-NC-SA 2.0",
+  "url": "https://www.flickr.com/photos/46920115@N03/8099999133"
+ },
+ {
+  "name": "up_sunset",
+  "title": "Sunset over the Steppe",
+  "author": "upyernoz",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/upyernoz/4983155596/"
+ },
+ {
+  "name": "p_past",
+  "title": "A view to the past",
+  "author": "meadowsaffron",
+  "license": "CC BY-NC-SA 2.0",
+  "url": "https://www.flickr.com/photos/19214531@N00/7589773464"
+ },
+ {
+  "name": "up_dawn",
+  "title": "Dawn on the Road",
+  "author": "upyernoz",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/48600082269@N01/5606945976"
+ },
+ {
+  "name": "a_ast4",
+  "title": "IMG_9267 Astana, Kazakhstan",
+  "author": "Ninara",
+  "license": "CC BY 2.0",
+  "url": "https://www.flickr.com/photos/37583176@N00/8239484922"
+ },
+ {
+  "name": "u_tyl2",
+  "title": "P9130264",
+  "author": "t_y_l",
+  "license": "CC BY-SA 2.0",
+  "url": "https://www.flickr.com/photos/46258424@N06/39373787374"
+ },
+ {
+  "name": "k_saukele",
+  "title": "Kazakh saukele",
+  "author": "Dauren Nabijan",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kazakh_saukele.jpg"
+ },
+ {
+  "name": "k_kebeje2",
+  "title": "Kebezhe, XIXth century",
+  "author": "PlainVector",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kebezhe%2C_XIXth_century.jpg"
+ },
+ {
+  "name": "k_dombra",
+  "title": "Dombra, early XXth century",
+  "author": "PlainVector",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dombra%2C_early_XXth_century.jpg"
+ },
+ {
+  "name": "k_tegene",
+  "title": "Шоқан Уәлихановтың әжесі Айғанымның тегенесі. XIX ғ",
+  "author": "Muzaffar Turgunov",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BE%D2%9B%D0%B0%D0%BD_%D0%A3%D3%99%D0%BB%D0%B8%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D1%82%D1%8B%D2%A3_%D3%99%D0%B6%D0%B5%D1%81%D1%96_%D0%90%D0%B9%D2%93%D0%B0%D0%BD%D1%8B%D0%BC%D0%BD%D1%8B%D2%A3_%D1%82%D0%B5%D0%B3%D0%B5%D0%BD%D0%B5%D1%81%D1%96._XIX_%D2%93.jpg"
+ },
+ {
+  "name": "n_moon",
+  "title": "Неповторимый лунный пейзаж",
+  "author": "Maratkid",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%BC%D1%8B%D0%B9_%D0%BB%D1%83%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg"
+ },
+ {
+  "name": "n_milkyarch",
+  "title": "The Milky Way arch in the steppes of Kazakhstan",
+  "author": "Astrobond",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Milky_Way_arch_in_the_steppes_of_Kazakhstan.jpg"
+ },
+ {
+  "name": "n_milkykar",
+  "title": "The Milky Way in the mountains of the Karaganda region, Kazakhstan",
+  "author": "Astrobond",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Milky_Way_in_the_mountains_of_the_Karaganda_region%2C_Kazakhstan.jpg"
+ },
+ {
+  "name": "k_syrmaq2",
+  "title": "Syrmaq. Kazakh carpet",
+  "author": "Author unknown",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Syrmaq._Kazakh_carpet.jpg"
+ },
+ {
+  "name": "n_tanatu",
+  "title": "Бозанбай 07302026 045543 таң ату",
+  "author": "Qazaq1299",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B7%D0%B0%D0%BD%D0%B1%D0%B0%D0%B9_07302026_045543_%D1%82%D0%B0%D2%A3_%D0%B0%D1%82%D1%83.jpg"
+ },
+ {
+  "name": "n_shansky",
+  "title": "Небо в юрте",
+  "author": "Zamunu45",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D0%B1%D0%BE_%D0%B2_%D1%8E%D1%80%D1%82%D0%B5.jpg"
+ },
+ {
+  "name": "n_tsautumn",
+  "title": "Тянь-Шань осенью",
+  "author": "Exxocette",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D1%8C_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%D1%8E.jpg"
+ },
+ {
+  "name": "n_ustyurt",
+  "title": "Там, где можно увидеть космос. Устюртский заповедник",
+  "author": "Максат79",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%BC%2C_%D0%B3%D0%B4%D0%B5_%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE_%D1%83%D0%B2%D0%B8%D0%B4%D0%B5%D1%82%D1%8C_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81._%D0%A3%D1%81%D1%82%D1%8E%D1%80%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.jpg"
+ },
+ {
+  "name": "n_shanyellow",
+  "title": "Shanyraq 1",
+  "author": "OuMariyam",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shanyraq_1.jpg"
+ },
+ {
+  "name": "n_bozzhyra",
+  "title": "Бозжыра. Звездное небо",
+  "author": "Максат79",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B7%D0%B6%D1%8B%D1%80%D0%B0._%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B5_%D0%BD%D0%B5%D0%B1%D0%BE.jpg"
+ },
+ {
+  "name": "n_shanlamp",
+  "title": "Шаңырақ",
+  "author": "Abatova saltanat",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D2%A3%D1%8B%D1%80%D0%B0%D2%9B.JPG"
+ },
+ {
+  "name": "n_teayurt",
+  "title": "Kazakh woman serving tea",
+  "author": "Altaihunters",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kazakh_woman_serving_tea.JPG"
+ },
+ {
+  "name": "n_steppedusk",
+  "title": "ЛЕТНЯЯ СТЕПЬ на ЗАКАТЕ",
+  "author": "RS128",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%95%D0%A2%D0%9D%D0%AF%D0%AF_%D0%A1%D0%A2%D0%95%D0%9F%D0%AC_%D0%BD%D0%B0_%D0%97%D0%90%D0%9A%D0%90%D0%A2%D0%95.jpg"
+ },
+ {
+  "name": "n_yurtorn",
+  "title": "Киіз үй",
+  "author": "Bakytgul Salykhova",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%96%D0%B7_%D2%AF%D0%B9.JPG"
+ },
+ {
+  "name": "n_astyurt",
+  "title": "Astana pyramid, Exhibition of items of nomadic Kazakh life, 2026 1",
+  "author": "Bdx",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Astana_pyramid%2C_Exhibition_of_items_of_nomadic_Kazakh_life%2C_2026_1.jpg"
+ },
+ {
+  "name": "n_assymilky",
+  "title": "Assy-Turgen Observatory under the Milky Way",
+  "author": "Astrobond",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Assy-Turgen_Observatory_under_the_Milky_Way.jpg"
+ },
+ {
+  "name": "n_burabay",
+  "title": "Классический вид на скалу Окжетпес в рамках осени. Бурабай",
+  "author": "Евгений Емельянов",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4_%D0%BD%D0%B0_%D1%81%D0%BA%D0%B0%D0%BB%D1%83_%D0%9E%D0%BA%D0%B6%D0%B5%D1%82%D0%BF%D0%B5%D1%81_%D0%B2_%D1%80%D0%B0%D0%BC%D0%BA%D0%B0%D1%85_%D0%BE%D1%81%D0%B5%D0%BD%D0%B8._%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9.jpg"
+ },
+ {
+  "name": "n_assybw",
+  "title": "Плато Ассы на закате",
+  "author": "Rem.photographer",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D1%82%D0%BE_%D0%90%D1%81%D1%81%D1%8B_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5.jpg"
+ },
+ {
+  "name": "n_kokzhar",
+  "title": "Кокжар, Алматы",
+  "author": "Gulim 8",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BA%D0%B6%D0%B0%D1%80%2C_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg"
+ },
+ {
+  "name": "n_kazjurto",
+  "title": "Kazaĥa jurto",
+  "author": "RG72",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kaza%C4%A5a_jurto.jpg"
+ },
+ {
+  "name": "n_baskur",
+  "title": "Басқұр2",
+  "author": "Arystanbek at Kazakh Wikipedia",
+  "license": "GFDL",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%81%D2%9B%D2%B1%D1%802.jpg"
+ },
+ {
+  "name": "n_steppekz",
+  "title": "Steppe",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Steppe.jpg"
+ },
+ {
+  "name": "n_nauryzyurt",
+  "title": "Фото0154 Убранство казахской юрты на праздник Наурыз",
+  "author": "Stanislaw0208",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D1%82%D0%BE0154_%D0%A3%D0%B1%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%BE_%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%BE%D0%B9_%D1%8E%D1%80%D1%82%D1%8B_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA_%D0%9D%D0%B0%D1%83%D1%80%D1%8B%D0%B7.jpg"
+ },
+ {
+  "name": "n_parisyurt",
+  "title": "Paris.Yourte Kazakh",
+  "author": "Popolon",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Paris.Yourte_Kazakh.jpg"
+ },
+ {
+  "name": "n_souvenir",
+  "title": "Казахский сувенир ручной работы",
+  "author": "Машка кашка",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D1%83%D0%B2%D0%B5%D0%BD%D0%B8%D1%80_%D1%80%D1%83%D1%87%D0%BD%D0%BE%D0%B9_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg"
+ },
+ {
+  "name": "k_shii",
+  "title": "Shimshi. Kazakh mat",
+  "author": "Author unknown",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shimshi._Kazakh_mat.jpg"
+ },
+ {
+  "name": "n_kolsai",
+  "title": "Юрты около озера Кольсай, 2022",
+  "author": "Maria Matvienko Astana",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%AE%D1%80%D1%82%D1%8B_%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%B0%D0%B9%2C_2022.jpg"
+ },
+ {
+  "name": "n_woodbeasts",
+  "title": "Фигурки из дерева в зверином стиле",
+  "author": "Машка кашка",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B8%D0%B3%D1%83%D1%80%D0%BA%D0%B8_%D0%B8%D0%B7_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%B0_%D0%B2_%D0%B7%D0%B2%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D0%BC_%D1%81%D1%82%D0%B8%D0%BB%D0%B5.jpg"
  }
 ]; if (typeof module !== 'undefined') module.exports = CREDITS; else globalThis.CREDITS = CREDITS; })();
