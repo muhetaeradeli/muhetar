@@ -10,7 +10,7 @@ import json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the photographs the film uses, in order of appearance
 CHOSEN = [  # every photograph the film shows (film-plan.js)
-    'a_ast1', 'a_ast2', 'a_ast5', 'ak_sunset', 'az_sunset', 'c_costume', 'c_inger', 'c_pattern', 'ch_int1',
+    'a_ast1', 'a_ast6', 'a_ast5', 'ak_sunset', 'az_sunset', 'c_costume', 'c_inger', 'c_pattern', 'ch_int1',
     'ch_int2', 'ch_int3', 'dal_objets', 'dal_vase', 'gv_yurt', 'ir_yurt', 'live_stars', 'my_1', 'my_2', 'n_camels',
     'n_felt', 'n_gerdoor', 'n_horseman', 'n_museumtash', 'n_sheep1', 'n_sheep2', 'n_sheep3', 'n_silk',
     'n_tamgaly1', 'n_tamgaly2', 'n_timeless', 'n_wedding', 'n_winter', 'n_wood', 'nin_pano', 'p_children',
