@@ -36,10 +36,10 @@
   const both = (...fs) => (c, t, sh) => fs.forEach((f) => f(c, t, sh));
   // the background photograph of each chapter's title card
   const CARD = {
-    c01: 'n2_charyn', c02: 'n_camel2', c03: 'n2_mist', c04: 'live_stars', c05: 's_sunrise', c06: 'gv_yurt', c07: 's_talas', c08: 'n_tamgaly2',
-    c09: 'p_grandma', c10: 'n_silk', c11: 'y_bishkek', c12: 'c_pattern', c13: 'ch_int2', c14: 'k_ger', c15: 'n_camels', c16: 'live_stars',
+    c01: 'n2_charyn', c02: 'n_assymilky', c03: 'n2_mist', c04: 'live_stars', c05: 's_sunrise', c06: 'gv_yurt', c07: 's_talas', c08: 'n_tamgaly2',
+    c09: 'p_grandma', c10: 'n_burabay', c11: 'n_assybw', c12: 'c_pattern', c13: 'ch_int2', c14: 'k_ger', c15: 'n_camels', c16: 'live_stars',
     c17: 's_before', c18: 'n_sheep1', c19: 'gv_yurt', c20: 'ch_int1', c21: 'p_grandma', c22: 'p_spin', c23: 'a_ast3', c24: 'c_pattern', c25: 'u_museum',
-    c26: 'c_pattern', c27: 'c_pattern', c28: 'ch_int2', c29: 'c_costume', c30: 'a_ast1', c31: 'u_pch1', c32: 'c_pattern', c33: 'ch_int3', c34: 'n_museumtash',
+    c26: 'c_pattern', c27: 'c_pattern', c28: 'ch_int2', c29: 'c_costume', c30: 'a_ast1', c31: 'u_pch1', c32: 'c_pattern', c33: 'ch_int3', c34: 'n_kokzhar',
     c35: 'undp_altyn', c36: 'c_pattern', c37: 'user_shanyrak', c38: 'ch_int2', c39: 'a_ast2', c40: 'n_wood', c41: 'a_ast1', c42: 'u_museum',
   };
 
@@ -171,7 +171,7 @@
   // ===== c10 — Ою-өрнектегі шексіздік идеясы =====
   P('L100', 'ch_int2', [{ zoom: 1.45, x: 0.25, y: 0.4 }, { zoom: 1.45, x: 0.8, y: 0.5 }], { linear: true });
   P('L101', 'n_yurtorn', mv('in', 0.45, 0.45, 1.3), { draw: Ch('L101', [['ЖОЛАҚ', 'жолақ'], ['ТҰЙЫҚ ЖИЕК', 'тұйық']]) }); Pw('L101', 'тұйық', 'p_chris', mv('out', 0.5, 0.5, 1.05), { draw: Ch('L101', [['ЖОЛАҚ', 'жолақ'], ['ТҰЙЫҚ ЖИЕК', 'тұйық']]) });
-  P('L102', 'n2_shyrdak', mv('r2l', 0.5, 0.5, 1.2), { draw: Ch('L102', [['КОМПОЗИЦИЯ ШЕГІНЕН ТЫС', 'шегінен']]) });
+  P('L102', 'n_astyurt', mv('r2l', 0.5, 0.5, 1.2), { draw: Ch('L102', [['КОМПОЗИЦИЯ ШЕГІНЕН ТЫС', 'шегінен']]) });
   Gr('L103', GR.tiling({ title: 'МОДУЛЬДЕРДІҢ ЫРҒАҚТЫ ҚАЙТАЛАНУЫ' }));
   Gr('L104', GR.circle({ horns: 0.01, title: 'ТҰЙЫҚ ШЕҢБЕРЛІК КОМПОЗИЦИЯ' })); Gw('L104', 'орталықтан', GR.tortkulak({ label: 'ОРТАЛЫҚТАН ЖАН-ЖАҚҚА' })); Gw('L104', 'жиегін', GR.border({ center: true, title: 'ЖИЕГІН АЙНАЛА' }));
   Gr('L105', GR.symmetry({ rotAt: at('L105', 'айналмалы') })); Gw('L105', 'шиыршық', GR.spiral({ title: 'ШИЫРШЫҚ ПЕН ИРЕК' }));
