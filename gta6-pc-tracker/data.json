@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-03T02:52:53.854202+00:00",
+ "updated": "2026-12-03T09:00:45.330593+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
  },
  "items": [
+  {
+   "title": "GTA VI Console Launch Cuts Steam Revenue for First Time in Five Years",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UGRjcDh1UmJDODdtNk42TnFxZ1A1aEptbmdzQ1FSZnZhdkxOT1V6ZFBBcjdsRm9VOFg5ZkkybHAxN3lzSGtxbnhiN2plN1NXOFA1WUk4MllzM09xeFRVM0RTZXFCT3ZvREF0NVBPUDV0N19MS3c?oc=5",
+   "source": "BigGo Finance",
+   "tier": "未核实",
+   "date": "2026-12-02T21:05:00+00:00"
+  },
   {
    "title": "Take-Two 加大对 GTA6 PC 版移植项目的封杀力度，强制下架 7900 个 GitHub 仓库",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSeEx1NmxFcWZXSFJudUhOMXF3NHZkc0hlRkNSZkRMQXlHNkU1MzdScHdlNXpEMENVM0ZDU3VCSWVMZFVJOGtzTnRMZDFfb2NONmgtWjNla04tV19MQ09SZ3Y4OHd0Zw?oc=5",
@@ -74,6 +81,13 @@
    "source": "iXBT.games",
    "tier": "未核实",
    "date": "2026-12-01T11:13:00+00:00"
+  },
+  {
+   "title": "《GTA6》更新文件出现 Win64 DX12 着色器，玩家猜测 PC 版 2027 年 Q1 发售",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MZHU5OUJibG9TSy14WTdEZnZWOXBDTDQyQzNGeDBlcEEyZlF1OGhFSlBGVm15TUl1T0toMlZXYm13a3pLOWhsRkhxUk9hbFFkdEVTYjR1UjhUNmdzSlVZWWpQVkpQVmlvbVhwT0g3Njh0YmtYbXV2a0lYQlZtMG8?oc=5",
+   "source": "新浪财经",
+   "tier": "未核实",
+   "date": "2026-12-01T10:56:19+00:00"
   },
   {
    "title": "Red Dead Redemption 2 set an all-time Steam peak of 105,033 players on 29 November, with GTA 6 having no announced PC version",
@@ -354,6 +368,13 @@
    "source": "Vocal",
    "tier": "未核实",
    "date": "2026-11-28T08:07:07+00:00"
+  },
+  {
+   "title": "GTA 6 VR: Is There a VR Mode, a VR Mod or a PC Version?",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPeGNrUGEyVGc5Sm1wQl82c291Wk1zaFhkcW1xQjEzRWM5anVpRW9PbXRoTWNVRU04ZnJZ?oc=5",
+   "source": "vr.org",
+   "tier": "未核实",
+   "date": "2026-11-28T08:00:00+00:00"
   },
   {
    "title": "GTA 6 PC Modders Test Multiplayer with Vehicle Syncing, Proximity Chat",
@@ -991,6 +1012,13 @@
    "source": "凤凰网",
    "tier": "未核实",
    "date": "2026-11-14T08:00:00+00:00"
+  },
+  {
+   "title": "Fake GTA 6 download goes after Steam logins and crypto wallet data",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIUXRYN1ItMTZmM2I4YktqUk5VdlVnT1hUZmJFT3ZieE5pZzR1X2R4MXpvQlNLVWtZdkxhM1g0LTcwcl9sQldGbG5iQlRrZlBaUlItVUg5VlBFNVU1YUJJcTdzQXFtN3RHXzhjVTBZVzBYeGViTElF?oc=5",
+   "source": "Help Net Security",
+   "tier": "未核实",
+   "date": "2026-11-13T08:00:00+00:00"
   },
   {
    "title": "GTA 6 PC News - Tracking When It Will Release",
