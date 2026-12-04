@@ -41,10 +41,22 @@
         ['ЗАМАНАУИ ТЕХНОЛОГИЯЛАР', ['параметрлік, генеративтік жобалау', 'модуль өлшемі мен қайталану', 'бұрылу бұрышы мен аралық', 'ЖИ көмегімен нұсқалар іздеу', 'дерекпен, түпнұсқамен тексеру']],
         ['ЭТИКА, АЛГОРИТМ ЖӘНЕ БАҒАЛАУ', ['шығу тегі, мағынасы, авторлық құқық', 'қасиетті белгіні орынсыз қолданбау', 'мақсат → зерттеу → талдау → стилизация', 'материал → прототип → тексеру', 'қызмет, тұтастық, сәйкестік']]] },
   };
+  // a whole photograph, uncropped (shots marked full: true, at the teacher's request: the full picture, not a piece of
+  // it): fitted inside the frame over a dimmed, blurred copy of itself, with a slow push that never cuts it
+  const fullPhoto = (c, img, t, k0, k1) => {
+    const h = BOT - TOP, fit = Math.min(W / img.width, h / img.height), cov = Math.max(W / img.width, h / img.height) * 1.08;
+    c.save(); c.beginPath(); c.rect(0, TOP, W, h); c.clip();
+    c.filter = `blur(${Math.round(36 * (G.scale || 1))}px) brightness(0.45)`;
+    c.drawImage(img, CX - img.width * cov / 2, TOP + h / 2 - img.height * cov / 2, img.width * cov, img.height * cov);
+    c.filter = 'none';
+    const z = lerp(0.95, 1.0, ease.inOutQuad(clamp((t - k0) / (k1 - k0)))), w2 = img.width * fit * z, h2 = img.height * fit * z;
+    c.drawImage(img, CX - w2 / 2, TOP + h / 2 - h2 / 2, w2, h2);
+    c.restore();
+  };
   // the end: the steppe at sunset, the title and the text it is made from
   const endPainter = (c, t, sh) => {
     const img = IMG.my_1;
-    if (img) G.kenBurns(c, img, 0, TOP, W, BOT - TOP, t, sh.start - 0.5, sh.end, { from: { zoom: 1.3, x: 0.45, y: 0.6 }, to: { zoom: 1.02, x: 0.5, y: 0.55 } });
+    if (img) fullPhoto(c, img, t, sh.start - 0.5, sh.end);
     H.grade(c, 0.1, 0.3);
     c.fillStyle = `rgba(0,0,0,${0.66 * io(t, ev.fin - 0.4, ev.fin + 1.2)})`; c.fillRect(0, 0, W, HH);
     K.alpha(c, uu(t, ev.fin, ev.fin + 1.0), () => { K.shanyrak(c, CX, 230, 44, GOLD, 3, t * 0.08); K.text(c, 'ШЕКСІЗДІК ПЕН МӘҢГІЛІК', CX, 330, { size: 66, weight: 800, spacing: 5, shadow: 24 }); K.rect(c, CX - 200, 374, 400, 2, GOLD); });
@@ -77,7 +89,8 @@
     if (sh.paint) sh.paint(c, t, sh);
     else {
       const img = IMG[sh.img];
-      if (img) {
+      if (img && sh.full) { fullPhoto(c, img, t, sh.k0, sh.k1); H.grade(c, sh.warm ?? 0.08, 0.3); }
+      else if (img) {
         const [a, b] = sh.mv;
         if (sh.rot) K.cam(c, { rot: (t - sh.k0) * sh.rot }, () => G.kenBurns(c, img, -340, TOP - 340, W + 680, BOT - TOP + 680, t, sh.k0, sh.k1, { from: a, to: b, ease: ease.inOutQuad }));
         else G.kenBurns(c, img, 0, TOP, W, BOT - TOP, t, sh.k0, sh.k1, { from: a, to: b, ease: sh.linear ? (x) => x : ease.inOutQuad });
