@@ -1,10 +1,45 @@
 {
- "updated": "2026-12-04T07:49:55.995878+00:00",
+ "updated": "2026-12-04T13:43:09.687823+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
  },
  "items": [
+  {
+   "title": "Official PC version of Grand Theft Auto VI mentioned in Take-Two Interactive's copyright documents",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSllheHNwSzNFaXdEQUFfblBCdHVxRGdMVDA5UWliaGFuZFhIdWp5dFQ4RmY4S0xVNVFZTDktRklld3Jyb0Y4U05scXo1bGJTaWphMWppOHdieG9NVmh5S3dBbC1rd2ZaUUdFRWdBMnYzUlBucEx0Skg1eTQ2RjZnT1RtNTFwYnpVeHVUQzRoUmtpM09kM0JvLW9FZHd5UVhleEVQQldtTXo2bU1ZVWFqb2x3a1ZpcGlpTDNrczRzXzZ3ODY1Zl9wQTlEVGhiX1ppNHJUUUwzcm9PSnVsLUNQWkJSTk1oUQ?oc=5",
+   "source": "GameGPU",
+   "tier": "未核实",
+   "date": "2026-12-04T13:05:11+00:00"
+  },
+  {
+   "title": "Take-Two stock holds Outperform rating at Oppenheimer on GTA VI PC outlook",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUdNWmN0VUhnd21KQW1ILUZxeXlhd0dydi1NYktCck9ZdHRmdkl3NmdvdWNPeWdEZXg4cGJUcmdIQ0QtRmNUSGpMVzkxQkZVd1BLWGRMYjBmWFNvcGtCTU5JNjB2M2EyZ2JoNklrNmNabVB3aVQxeTVuQm83NUVNaVRwaHBVY0dRQ21pOHJDWkRTU3FzTU1ia3A5QUlub3NwWGQ0N3FvMzJGTWdtejBBb2RlbHBiclF1eTlMbnNkX1FocDhabzBRMzIxVGV6eEU?oc=5",
+   "source": "Investing.com India",
+   "tier": "未核实",
+   "date": "2026-12-04T12:20:16+00:00"
+  },
+  {
+   "title": "Will GTA 6 run at 60fps when it releases on PC?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSEpIakgtaFJWQVgzeXllWFVId1RORUhDMl9za1RMLUI1NUZNOVhvaFgzaVpUbnF3LXpuV3BmOVc0MC1sekI0ZC10QTZnbTZnNUxLeDdQZjhVSjI2UWxvNDJENjVGOWtpSFlDT2ln?oc=5",
+   "source": "Indy100",
+   "tier": "未核实",
+   "date": "2026-12-04T12:00:24+00:00"
+  },
+  {
+   "title": "GTA 6 PC Release Hopes Rise After Take-Two GitHub Notice",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGhubXZZd3VUVHFhRlR5R1h0dDZNaFMyM3h2NFpqTWVWYjlfNzZ6RjhuV3NKUmc1dWdfTVJvdGFXWU9obDVrXzlBLXJKU0V3dVBvYV84WEpENm01YU9Ccmt5S2hmaWNoQjBERjQteVYyWHc3bW56YllxeW10ZHZBdzF6NkliaWZlS2RNLQ?oc=5",
+   "source": "destroy all fanboys!",
+   "tier": "未核实",
+   "date": "2026-12-04T11:58:09+00:00"
+  },
+  {
+   "title": "GTA 6 on PC: Why rapid progress has suddenly slowed",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnREMmV6Mm5MRmhNdmdKNUpYdExVQmdqUWFmTC1hMmVOQktmOWhyQ0VsQmtpeXlNM25SYVJZM2ZXbFYtQzVXSktjV0xCTWh2ZGhnUjdMV0FjSDNrcEV2eUduRGp3ZkhYNkswdEE1WDZnZldlampYX2VXSjZwZnhKY0VRQllpWUh5TTlYcnhiWFBIXzdtMWhfTVpqOA?oc=5",
+   "source": "Notebookcheck",
+   "tier": "未核实",
+   "date": "2026-12-04T09:02:00+00:00"
+  },
   {
    "title": "GTA VI PC Release Gets its Biggest Hint Yet From Take-Two",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjJpOFlYRHcyN0F6M0dIUXNUYnREQkdzeGl5M2tpMGZNcjRLeXZJcTNRTzNXWF9RUWRwbE9aUXRyZnZqWkl0aUJPWW4wTmlDamFNT0tpVVM1Q3piakxrcVNOWUM4THh0WTNmWHVEQVBJdy0ySEVzbHFDdUZzSlEydTd1N3VmMGNlUWlTX3FfUQ?oc=5",
@@ -16,6 +51,13 @@
    "title": "Porting GTA 6 to PC with Claude Goes Viral: Will AI Transform the Future of Game Development?",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVkRwazk5NWZBcjg4UEdUVENOa1g0Z3dKZHFlWUlxd2w0bDI0dlVPb2NJUS02c0syZmkxZG9QR0Z0TC13Mks5Nkt0UWJ3WXZUbl9V?oc=5",
    "source": "36氪",
+   "tier": "未核实",
+   "date": "2026-12-04T00:23:57+00:00"
+  },
+  {
+   "title": "Porting GTA 6 to PC with Claude Goes Viral: Will AI Transform the Future of Game Development?",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVkRwazk5NWZBcjg4UEdUVENOa1g0Z3dKZHFlWUlxd2w0bDI0dlVPb2NJUS02c0syZmkxZG9QR0Z0TC13Mks5Nkt0UWJ3WXZUbl9V?oc=5",
+   "source": "eu.36kr.com",
    "tier": "未核实",
    "date": "2026-12-04T00:23:57+00:00"
   },
