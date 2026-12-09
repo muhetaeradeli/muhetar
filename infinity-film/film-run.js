@@ -53,11 +53,9 @@
     c.drawImage(img, CX - w2 / 2, TOP + h / 2 - h2 / 2, w2, h2);
     c.restore();
   };
-  // the end: the steppe at sunset, the title and the text it is made from
+  // the end: the title and the makers, on a plain dark ground (its photograph was removed at the teacher's request)
   const endPainter = (c, t, sh) => {
-    const img = IMG.my_1;
-    if (img) fullPhoto(c, img, t, sh.start - 0.5, sh.end);
-    H.grade(c, 0.1, 0.3);
+    c.fillStyle = K.grad(c, 0, TOP, 0, BOT, [[0, '#141A30'], [1, '#0B0D16']]); c.fillRect(0, 0, W, HH);
     c.fillStyle = `rgba(0,0,0,${0.66 * io(t, ev.fin - 0.4, ev.fin + 1.2)})`; c.fillRect(0, 0, W, HH);
     K.alpha(c, uu(t, ev.fin, ev.fin + 1.0), () => { K.shanyrak(c, CX, 230, 44, GOLD, 3, t * 0.08); K.text(c, 'ШЕКСІЗДІК ПЕН МӘҢГІЛІК', CX, 330, { size: 66, weight: 800, spacing: 5, shadow: 24 }); K.rect(c, CX - 200, 374, 400, 2, GOLD); });
     // the makers of the film (no photo credits on the end card, by request)
