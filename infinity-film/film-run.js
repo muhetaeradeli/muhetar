@@ -78,7 +78,7 @@
     shots.push({ id: head.id, start: sc.t0 - 0.2, fade: 0.9, paint: cardPainter(n), order: -1000 + i });
   });
   figs.forEach((f) => shots.push({ id: null, start: f.t - 0.6, fade: 1.0, paint: GR.mindmap(FIG[f.n]), order: 1e5 }));
-  shots.push({ id: null, start: ev.fin - 1.4, fade: 1.4, paint: endPainter, order: 2e5 });
+  // (no end card: removed at the teacher's request; the last photograph runs to the end)
   shots.sort((a, b) => a.start - b.start || a.order - b.order);
   shots.forEach((s, i) => { const nx = shots[i + 1]; s.end = nx ? nx.start : SC.DURATION; s.k0 = s.start - 0.3; s.k1 = s.end + (nx ? nx.fade : 1) + 0.3; });
 
