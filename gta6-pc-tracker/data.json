@@ -1,10 +1,38 @@
 {
- "updated": "2026-12-17T06:05:52.385513+00:00",
+ "updated": "2026-12-17T13:25:56.317600+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
  },
  "items": [
+  {
+   "title": "GTA 6 on PC Could Be Rough: Ryzen 3600 vs. 5800X3D Revisited",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFNDVkNF9HazJONXhEZVEyQ0U3amdPTmtrYjQwLTVRNXlTZldyTG83bU8yZDBFNXpxUzdMN0I0eHJUUVlrbDBnb1YxdmZ4RmI2cEFad2dyQ3BmWWRFOU8tMi1fa05YSm5FWUE?oc=5",
+   "source": "TechSpot",
+   "tier": "未核实",
+   "date": "2026-12-17T10:20:00+00:00"
+  },
+  {
+   "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGh5VHJ1d1ZtV2J6emNzQVRSMlFOR3hjdFplZms3OWpwVFhuVTBldjAyeVZtd3B6cTQ1Z2ktTVEtaFRWd2ZpT3VWRnJ1QmlxckY4WVVJWmNfZ0cxRmFNVXR2cG01MWpFZ0szRnRKLVByLUVDY19hLWJta2dpbjJTdE9KdHhScGl1R3g1TW80cjI5MmhkN2N6V0xWNWNYT0NHcnpTOG85NXp6bWdFemxZdXVrS3BPS1E?oc=5",
+   "source": "GameGPU",
+   "tier": "未核实",
+   "date": "2026-12-17T09:31:07+00:00"
+  },
+  {
+   "title": "GTA 6 PC Release Date May Be Sooner Than Any Of Us Expected",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzFkMnlvcUFyc0VVaXZNaDAxcnU3NlFNbFVDbUl3YVdNUjRDVFExeGxHYzVNQUVUT2xEQ3FaNTdXRUFCUkVxdk9DTldGYVVURXNONnhuRXZHMm9wcFMtS0xsMmxIM3E3RmNnQm1OTlJUQkJHQ1hValVwU29ad082VGVJQjQwUTY3NDU4YkJDNWNYaWlzdDl5VA?oc=5",
+   "source": "OpenCritic",
+   "tier": "未核实",
+   "date": "2026-12-17T08:20:35+00:00"
+  },
+  {
+   "title": "GTA 6 PC Release Date May Be Sooner Than Any Of Us Expected",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50M0gtQVhZNkhJdnBTYkhDU1RWVEVVLXpDZDVqMjBxTk1BX05pTk83RURfTGVMLW95Tnk3SUZrSi1YbnhxT3RJY09JRklBQ2hQdnVoS1pBQjJONnh2SHpNN3NB?oc=5",
+   "source": "ScreenRant",
+   "tier": "未核实",
+   "date": "2026-12-17T08:01:19+00:00"
+  },
   {
    "title": "Sideways Expansion, Story DLC, PC Release, and Online — What to Expect from GTA 6 in 2027?",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fbHh1ajJobk5pZFB4SkNMeW11T0FNbDBMUmJOX1phR1BKM0RUaDdMU2FUUnlZcW9CRW5IRFZvdEw5d1NjVFNlWkNZVUtic2EyRzlDbnVXLXBCOFY5NV95OGE3MXJOUmhoMW9JUXIydw?oc=5",
@@ -634,6 +662,13 @@
    "source": "Howl.Link",
    "tier": "未核实",
    "date": "2026-12-05T16:05:00+00:00"
+  },
+  {
+   "title": "‘GTA 6’ Update: Take-Two Appears to Confirm PC Release Is Coming",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWFByb2E0OElOSWF2Qzk2TEgyU1hOUi1NNVBySmd3ZENjeEdUQ0xPU1VWckVJSEdCRlIyYmFmOHRZVzE2bHR6MkFLQkpWWXpCRHhPdHhkQ01yS3hyMGNMYmdqR2lVSTJiOUF5X2M4SlZoSWlpLVg2WGV1amdIWTFmd2F2WXFOQQ?oc=5",
+   "source": "Yahoo Tech",
+   "tier": "未核实",
+   "date": "2026-12-05T08:00:00+00:00"
   },
   {
    "title": "I love GTA 6 on PS5 Pro — here are 7 features I want to see when it launches on PC",
@@ -2069,41 +2104,6 @@
    "source": "Mashable",
    "tier": "未核实",
    "date": "2026-10-13T16:00:31+00:00"
-  },
-  {
-   "title": "Grand Theft Auto VI’s PC release is slated for Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDl5bWNuUUdhV3RVTHlGWmJVSEc3OTQ3U3RiVmc5dkdsX1RELWM2VUg0VDJXY0tUSmdNNXczV09DcVA4ZjlBYmJERHRMUmdVSUw0LVM0N09WbktESHZHVjlNdkxhMm9lRlhneExuc2dmUjRyVGs3dm1QV2l0dmpOVDFR?oc=5",
-   "source": "GamesBeat",
-   "tier": "未核实",
-   "date": "2026-10-13T07:00:00+00:00"
-  },
-  {
-   "title": "GTA 6 Will Hit PC Just a Few Months After Consoles, According to a New Report",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qam9zYW1YMHF5UFZTRUdPekZ1Z243aHgzdWFMamJUM2p0clQybkwxR2paMGFzaEY1Y3BodFhXSDFqb1I0cHpRdU54RDA4VFpuRzNCaU9BYXpPQTE3OVlHRWNmd1hRLVI2X3kwOGlpblR4dw?oc=5",
-   "source": "IGN",
-   "tier": "媒体",
-   "date": "2026-10-13T07:00:00+00:00"
-  },
-  {
-   "title": "Grand Theft Auto VI is coming to PC in Q1 2027 – sources claim",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2QtQXl2N3FEQ29MdGUzal9ZaXBTOU9PYzFUc19KQ2ZkUlBzb1VVXy1XeGxVdWJaZ2hCaGRwZGlhQmlzZ25HU2JOem51M2o2eFlfd2xuU3g1c0t4ZjMzZ3czT2RGekpzaDFKdmc3M05BeXJlS1lNMC1YZnVmVGR1dDRVbGdHOHRGWERId1EwM2VYQ2pnd29iai1jbGkwXzB0?oc=5",
-   "source": "OC3D",
-   "tier": "未核实",
-   "date": "2026-10-13T07:00:00+00:00"
-  },
-  {
-   "title": "Rumor: Grand Theft Auto VI coming to PC in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkZlS3RJdHJoemxvMWFOSEtIZzRiTEdELU12dnBDV0NxdXd0QUhjWTJVTXZZRWs3UWNyRmctU1ItdlJtS3BMM2I1SlJCUVg2TTVHUEVBb29VTFpaSGpyenMxRTRsV2NxR2JZYVNDSHdud2tyd0pSZzA5ZWg0OHRneWNHVmQzUTFj?oc=5",
-   "source": "Gematsu",
-   "tier": "未核实",
-   "date": "2026-10-13T07:00:00+00:00"
-  },
-  {
-   "title": "‘Grand Theft Auto VI’ Reportedly Set for Early 2027 Release on PC",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjRPNlNhbTlKYUhna25HZEJXd3JGUmN3UEgwaGJBdUhkdUgwME5fY0pUSFQ3WVoweUd0Wk9lNURrWlhNa1JHXzhPMnNhWlg1b21BaWxhRVk0SnVWQWxUWmtwSThNMWhiV004eXY1S0txRFAwc3NxSEhGNi02OVNXOEpHeVR6VjFwalpZ?oc=5",
-   "source": "Complex",
-   "tier": "未核实",
-   "date": "2026-10-13T07:00:00+00:00"
   }
  ]
 }
