@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:14:45.439418+00:00",
+ "updated": "2026-12-18T05:36:50.304020+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
@@ -879,6 +879,13 @@
    "source": "腾讯新闻",
    "tier": "未核实",
    "date": "2026-12-04T02:35:06+00:00"
+  },
+  {
+   "title": "官方 PC 版《GTA6》游戏重要线索，Take-Two 首提“商业发行”表述",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01U0diaEd3NXVaQnJnS0NpWGEyVEI4N1F4UFRublJGeHZLb0FVdmRkcm85aGstU0lxZnI3RGpvS3MtSTRMdldQZ2FHWEFKV2c0WENwSXJBSHRQbGJYR1hScnVNQ1JHZENwc1QzSlJYeC02S3dGN3pvYzJQR1JCdkk?oc=5",
+   "source": "新浪财经",
+   "tier": "未核实",
+   "date": "2026-12-04T02:27:28+00:00"
   },
   {
    "title": "Porting GTA 6 to PC with Claude Goes Viral: Will AI Transform the Future of Game Development?",
@@ -2097,13 +2104,6 @@
    "source": "IGN",
    "tier": "媒体",
    "date": "2026-11-06T08:00:00+00:00"
-  },
-  {
-   "title": "Grand Theft Auto VI's PC release could take place as early as Q1 2027.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFA3Zk8wSmpyYm9laUtLTEdPSXZzRlI5OGFDM1NlSHZSbHZDMU9Walc2U01Mb01mVmhzaGxnTGV4SWtFNEZVTHVlNFljSUd1bzUxSFNGNWwwdW05UHdrTEVkZmRoRWNfNTFaUGFvUzJiTkJnZnhnZmVmSlVhRjJGRVNOUWQwbGNPd2g3RW43WFV3Q21aV2hwemcxZndmXzlLR3Uzb1BMNDJmR3JKNmxCakN4VUtVeTg?oc=5",
-   "source": "GameGPU",
-   "tier": "未核实",
-   "date": "2026-11-03T08:00:00+00:00"
   }
  ]
 }
