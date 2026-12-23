@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-23T14:03:44.091901+00:00",
+ "updated": "2026-12-23T23:12:58.007025+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
  },
  "items": [
+  {
+   "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNU0U1akR6dGtsOGxRVGcxdFF6ZXMwMHNrWWc2dXE0dWZlWUhUcFZjaFAyRzFtZXBLMXctMTlwSy1ZRm5zRGU1QklVQWFfeXgtam02ckZ0S3g1Ykc2U2daaklqeG9OV2lPYXhIY28wTmwzZVhoSHVIVEVwVXN0aGIwZV9WUzdGNG16WHNRR2tRRllJNVA5RlRmMWJQY0FEcjJhNExnNldJRDU4akY0S2ZtdGE4YXdEelJWcmhmTkdCNEQ0QUVMa2RzaTdpY2NHVG5aSXV3SGxkdmJYY01FNldaeFRJR0Z1eDdfM3ljc2htMHdyTFZZNmRDVzlJc21qdlRqVUszZUppRkE4UmlrdGZNZGlXMVgwT0R6?oc=5",
+   "source": "Tom's Hardware",
+   "tier": "媒体",
+   "date": "2026-12-23T20:00:00+00:00"
+  },
+  {
+   "title": "Gamers compare the cost of a $600 PlayStation 5 and a gaming PC capable of running GTA 6.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDdqMnRDbUZFaW0zUE11ZkVrUDl4bHowWnE0Z3NMZDBmOG1yQ0FoSHEzYUVFY2JkNDcxWmtyYWFDMjNxcDcteVJJbkdxVVZOMVg1aGtsOFFTMGJPS0dNUE1vS1ZYWmxybnV1WncxcjZQaWJTUU01eEZiS2s0V3hoSkFnV0RHZEJZSzl6U0xyMmlOd0RROXVSNDE2Y093Y1REZkdfUjBsck9tSUZSSnlCODROZGp1aFRTZUE?oc=5",
+   "source": "GameGPU",
+   "tier": "未核实",
+   "date": "2026-12-23T17:40:40+00:00"
+  },
+  {
+   "title": "GTA VI runs on Steam Deck and even displays on a pregnancy test",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEdRbWxBYXY1WG1BMDF4TEFXT2JVWFkxM2NISHRtS3ZIQUFFbnBSUTdDV3hkd0N3VXlrX3F2SmprQTlsQUg3U3VJelZMVTdDdHVycFpTODBUeDJ4SmlZeVJrcDJLNG40SmFoYld3ZHE2LUxtdlhEdWNia0E1RlJRZGg4amoyRFhFLURkakduRUxCaHd2NVBwVG5Gb1h3ZGxxYUxsamdMV3VZY2g5QWM3Xy16MA?oc=5",
+   "source": "Instant Gaming News",
+   "tier": "未核实",
+   "date": "2026-12-23T15:09:05+00:00"
+  },
   {
    "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjN3MlZ1Mkx6R3VoRWlCb0Zma2c1N2RHYnRiTkFVc3l1eHFMN0JhUUpDQWh2WkFobkVfUlVMY2c4OW15NHVNQUpJd3RvQUNOREt4bUNTd3VhOGlaelpQMVRMV2paZ3U5QUZrZHBBUWRpWld2UlIwWU1MT3ljcEF1TEQ4NWZkZk83ejh3bS1tdkN2c0NwYXpvQl9hWngwMlE0MkN5ZW1KWWFIX2owUkhnWUJvREZhcy15U3FuZERtbGs0eGJLYzVJemlwZ25kb0U?oc=5",
@@ -739,6 +760,13 @@
    "source": "腾讯新闻",
    "tier": "未核实",
    "date": "2026-12-08T15:41:10+00:00"
+  },
+  {
+   "title": "Grand Theft Auto VI en PC con CNF-Larp",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIOEhZUkxORmxpWmY0eHdLSmw2aXFSRXpCMldDU2d5SnlyYXhfX3lpT1VPYldhUEgxSE5Zc0czMDVmaTY0T0RLZ1EzdXJCLU5TaEZVeXdwWC11VUhy0gFgQVVfeXFMUFgtaW8zOWlRTTU2OGNubU5lSXA1VVhSWEtwc2VBeUVPSkc3Wk4xTE5Zay1sOHJwR196OEQ3emNxMER6OFQ3V1RXeDU1MENJN2x4Q0V5SDJvZndaeGZCMV9Z?oc=5",
+   "source": "ELSATE.com",
+   "tier": "未核实",
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "title": "曝《GTA6》PC版目标为2027年第一季度 Steam 是否同步发售仍未定",
@@ -2076,34 +2104,6 @@
    "source": "Video Games Chronicle",
    "tier": "媒体",
    "date": "2026-11-20T22:27:36+00:00"
-  },
-  {
-   "title": "The porting of Grand Theft Auto VI to PC could be the fastest in the studio's history.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS3JyZ282VWlDTnhYbXdBajdPbUZhSlUxaFZFeTlsM1U3c1NhS0tfV19qV05SUGhwQkZWejUyN3h4dlhOUFl3eGJMRTRRUUx5ckQzQmJNODhGVkVjVV9DT1V5bTJGMkRnc3VXQnVsV2h4cDhzbHdkZFFEeVdMRnp5X09RNWpDM3R5dHJrWkNqZFQ5QXB2b09uMWN0RXRicE5aMzU0azZldGxwUklCbWx3R1g0WHVuM1k0TnQ4?oc=5",
-   "source": "GameGPU",
-   "tier": "未核实",
-   "date": "2026-11-20T21:30:55+00:00"
-  },
-  {
-   "title": "When the heck is GTA 6 going to release on PC?",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GeGhWQnQ0amJKak9RdnBOYjNqRUtOeTRFVTNBZEltYUYwLW8wWGpBeWlOcVZHNHp5Q3dKcHlfdXZ2WlJWSzlTeU9rWjUyXzkyOVBobGgzdUd5QTJCUnVjRUdTcHUyXzdYYlJMa2t3MHlLREdnZkJhTA?oc=5",
-   "source": "PC Gamer",
-   "tier": "媒体",
-   "date": "2026-11-20T20:17:40+00:00"
-  },
-  {
-   "title": "Can your PC run GTA VI? The minimum RAM, GPU, and CPU requirements to expect",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3dKeF9hajJ0LURTb3ZReWY2dlNqM1ktZk9LWmdTeDIwT0FOUS1WSDgzYzNZYjlKVEpIRTJTNFJLRWYzOHZDdi15MTBxMnVkZC1tcWRob2pGbzlhNGcwcWRuejdZNElnVjEwQ1dqRkxfZ2NCQjNIWE10OWpOWWlDeHZR?oc=5",
-   "source": "ZDNET",
-   "tier": "未核实",
-   "date": "2026-11-20T20:15:47+00:00"
-  },
-  {
-   "title": "When Is GTA 6 Coming to PC? Online Release Date Explained",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14OEtkT2NaVExKUEdXS0xUNHZwMFkzdGdPdzJuUDhTV3pYaEZSWm5Gdk9SVllPb1ZjcWE2SHd0RW82YUNyNWVuemJXTVlBa3BFMmZCTkM2VjdRdzRQZEl1NnplQ0dNemRBNEZIU0ZB?oc=5",
-   "source": "VICE",
-   "tier": "未核实",
-   "date": "2026-11-20T14:21:12+00:00"
   }
  ]
 }
