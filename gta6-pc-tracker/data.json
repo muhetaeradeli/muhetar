@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-28T06:55:54.796120+00:00",
+ "updated": "2026-12-28T22:41:43.633555+00:00",
  "steam": {
   "ok": false,
   "text": "未上线"
  },
  "items": [
+  {
+   "title": "GTA 6 PC mods like Kerosene and Homestead now run on a jailbroken PS5 with VIModLoader",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW9mcThtYjNVSEZvUjFId0t5elRkVkV1OFREZVBMMFVQamFqSWsyRFZCT2p2MXF4RG9jNDdLRkJZYXdScnFGaUpteXp6aTFsZXg3QTZ6X2w2eWg5Rk4wakU3alFzbU1Bd3dHV2NNSjNjdy1Jal9iVFU4QzBSLWVULTJYdEF5dDJEZHpON3hNYnFIY0dSTGgzdkNBTURzRlVVbGtVSGFkcVUxX1ZHUkp6dFFPeWJfRmZUUGpBbFl1cVZEcWV2ZjNHbkpjNA?oc=5",
+   "source": "Notebookcheck",
+   "tier": "未核实",
+   "date": "2026-12-28T16:04:00+00:00"
+  },
   {
    "title": "GTA 6 PC Modathon and Vortex Support Planned by Nexus Mods; Rockstar Has Not Announced a PC Release",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlhUSE9hVnZ3VkxTWUF1MVZ1Ni1DRmhyMnQ5U3BqZjM4azk4amxtVXZ5Q1R2RF9vUndjNzB0WjRVR21XVmdlNjFudU1HR0Q3dHM2cDNiTUhXLWJVdWFHdkh1TkotX0JqdnYxMGU2SWFnS3NOdlNYbmhSbFZoczNHVURMYl9felU3Y2NTNHAxTEpOYkFpbXZqdmVLQmVDYjVBUjNCM2hqMS16cVJoUU1jc3hHYVhNbm5oSm5IbndsQU9iSTJERGZmcTdaMmFPSXlBWkE?oc=5",
@@ -46,6 +53,13 @@
    "source": "Dexerto",
    "tier": "未核实",
    "date": "2026-12-26T19:34:18+00:00"
+  },
+  {
+   "title": "GTA 6 PC mod cuts startup time by 67%",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abDFjTVRka2FPcmlJaEpRRV9BU1M0M0JnVUhzZExYdUFDQzJfU0llTFhiMG5QMEduUWE0cG9Yd3MtbDc4UTFQRWFPZ1NpMDRuZXVNaS11YkQ0QVAtZ19mbmhjRW1hdXV6V09jVHlBeFdfbWl5WVFEaHJVTQ?oc=5",
+   "source": "عرب هاردوير",
+   "tier": "未核实",
+   "date": "2026-12-26T12:25:42+00:00"
   },
   {
    "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
@@ -2090,20 +2104,6 @@
    "source": "shattered.io",
    "tier": "未核实",
    "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "title": "随着GTA 6 PC 移植版越来越接近可玩状态，据报道，Rockstar 正在对模组制作者和Discord 社区采取行动",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBydThxcHM5eGRKODIwZ1AzZGpGZWtjYTQwNllPUFlwc0hiR3Z2ZW03MVkzeVcwdUdCQ3hMOXd6YXJTQkZMc2lwelJ6SW00OGtvMmxaNUJ1bWdvUEdzdDIySTE4TEV6eFptbE5aQTUxVHV0RlZQUG1qaEZ5UnRjQQ?oc=5",
-   "source": "Notebookcheck CN",
-   "tier": "未核实",
-   "date": "2026-11-24T04:53:00+00:00"
-  },
-  {
-   "title": "GTA 6 PC release date: When is GTA 6 coming to PC?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNl9POFBmQnZ2ZzUxTW85UmJZUnZyd2lXQUItc1lKcEx1MHFHcUVBTGpDYThFVzUzdzdyTnR0dFV0SHlOZFhHN2FIdFRwT2xYRjRoQ09paFMtQUxBMGRTdjZMaUFmMEphNVRJbEFqSF9sdUxjV1pDUXQ3Sy1GZ1RWUXFmb25PWkZpdDVSb3lTM0NkNjFjeVFPRTFn?oc=5",
-   "source": "Esports.gg",
-   "tier": "未核实",
-   "date": "2026-11-24T00:07:14+00:00"
   }
  ]
 }
